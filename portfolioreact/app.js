@@ -8,7 +8,7 @@
     nome: "Carmino",
     curso: "Engenharia da Computação",
     instituicao: "Universidade Federal Exemplo",
-    semestre: "7º semestre",
+    semestre: "2º semestre",
     email: "carmino@exemplo.edu.br"
   };
 
@@ -66,7 +66,7 @@
   }
 
   function Hero() {
-    var stats = [["7º", "semestre"], ["8,8", "média geral"], ["4", "projetos"]];
+    var stats = [["2º", "semestre"], ["8,8", "média geral"], ["4", "projetos"]];
     return h("div", { className: "hero container" },
       h("h1", null, aluno.nome),
       h("p", { className: "role" },

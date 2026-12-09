@@ -1,0 +1,112 @@
+:root {
+  --paper: #f2f5f8;
+  --card: #ffffff;
+  --ink: #14213d;
+  --muted: #5a6780;
+  --line: #d5dce6;
+  --cobalt: #2f5bea;
+  --amber: #e8a33d;
+  --font-display: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0e1626;
+    --card: #16223a;
+    --ink: #eef2fa;
+    --muted: #9aa8c4;
+    --line: #2a3a5c;
+    --cobalt: #7b9bff;
+    --amber: #f0b45a;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+
+.container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+/* Navegação */
+.nav { position: sticky; top: 0; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--line); }
+.nav .container { display: flex; justify-content: space-between; align-items: center; height: 56px; }
+.nav strong { font-family: var(--font-display); font-size: 1.1rem; }
+.nav ul { display: flex; gap: 20px; list-style: none; padding: 0; }
+.nav a { color: var(--muted); text-decoration: none; font-size: .95rem; }
+.nav a:hover { color: var(--cobalt); }
+
+/* Hero */
+.hero { padding: 72px 0 56px; }
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 11vw, 6.5rem);
+  line-height: 1;
+  letter-spacing: -.03em;
+}
+.hero .role { font-size: 1.25rem; margin-top: 16px; max-width: 52ch; }
+.hero .meta { color: var(--muted); margin-top: 8px; }
+.hero-stats { display: flex; gap: 32px; margin-top: 32px; flex-wrap: wrap; }
+.hero-stats div { border-left: 3px solid var(--amber); padding-left: 12px; }
+.hero-stats b { display: block; font-family: var(--font-display); font-size: 1.6rem; }
+.hero-stats span { color: var(--muted); font-size: .9rem; }
+
+/* Seções */
+section { padding: 48px 0; border-top: 1px solid var(--line); }
+section h2 { font-family: var(--font-display); font-size: 1.9rem; margin-bottom: 24px; }
+
+/* Linguagens */
+.lang { display: grid; grid-template-columns: 110px 1fr 48px; align-items: center; gap: 12px; margin-bottom: 14px; }
+.lang .bar { height: 14px; background: var(--line); border-radius: 7px; overflow: hidden; }
+.lang .fill { height: 100%; background: var(--cobalt); border-radius: 7px; }
+.lang.lowest .fill { background: var(--amber); }
+.lang output { text-align: right; font-weight: 500; }
+.note { color: var(--muted); font-size: .9rem; margin-top: 8px; }
+
+/* Disciplinas */
+.courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.course { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+.course small { color: var(--muted); }
+.course h3 { font-family: var(--font-display); font-size: 1.05rem; margin: 2px 0 6px; }
+
+/* Projetos */
+.filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+.filters button {
+  font: inherit; cursor: pointer; padding: 6px 14px;
+  background: transparent; color: var(--ink);
+  border: 1px solid var(--line); border-radius: 999px;
+}
+.filters button[aria-pressed="true"] { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
+.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.project { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+.project h3 { font-family: var(--font-display); margin-bottom: 6px; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+.tags span { font-size: .8rem; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 1px 8px; }
+
+/* Trajetória */
+.timeline { list-style: none; padding: 0; border-left: 2px solid var(--line); margin-left: 6px; }
+.timeline li { position: relative; padding: 0 0 22px 24px; }
+.timeline li::before {
+  content: ""; position: absolute; left: -7px; top: 6px;
+  width: 12px; height: 12px; border-radius: 50%; background: var(--cobalt);
+}
+.timeline b { font-family: var(--font-display); }
+.timeline span { color: var(--muted); display: block; font-size: .9rem; }
+
+/* Contato */
+.contact a { color: var(--cobalt); }
+footer { padding: 32px 0 48px; color: var(--muted); font-size: .9rem; }
+
+@media (max-width: 560px) {
+  .nav ul { gap: 12px; }
+  .lang { grid-template-columns: 84px 1fr 44px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lang .fill { transition: width .9s ease; }
+}

@@ -5,11 +5,11 @@
 
   /* ---------- Dados (genéricos) ---------- */
   var aluno = {
-    nome: "Carmino",
+    nome: "Carmino Costa",
     curso: "Engenharia da Computação",
-    instituicao: "Universidade Federal Exemplo",
+    instituicao: "Universidade Ceuma Renascença",
     semestre: "2º semestre",
-    email: "carmino@exemplo.edu.br"
+    email: "carminolucas1000@gmail.com"
   };
 
   var linguagens = [
@@ -22,12 +22,12 @@
   ];
 
   var disciplinas = [
-    { sem: "1º semestre", nome: "Cálculo I", nota: "8,5" },
-    { sem: "2º semestre", nome: "Algoritmos e Estruturas de Dados", nota: "9,2" },
-    { sem: "3º semestre", nome: "Circuitos Digitais", nota: "8,8" },
-    { sem: "4º semestre", nome: "Arquitetura de Computadores", nota: "9,0" },
-    { sem: "5º semestre", nome: "Sistemas Operacionais", nota: "8,4" },
-    { sem: "6º semestre", nome: "Redes de Computadores", nota: "8,9" }
+    { sem: "Prototipação", nome: "Portifólio Pessoal", nota: "8,5" },
+    { sem: "Python", nome: "Entregáveis", nota: "9,2" },
+    { sem: "HTML", nome: "Entregáveis", nota: "8,8" },
+    { sem: "React", nome: "Portifólio", nota: "9,0" },
+    { sem: "Projeto intregador 1/2", nome: "VIVA +", nota: "8,4" },
+    { sem: "Projeto integrador 2/2", nome: "Clínicas", nota: "8,9" }
   ];
 
   var projetos = [
@@ -46,10 +46,10 @@
   ];
 
   var trajetoria = [
-    { ano: "2021", titulo: "Ingresso no curso", info: "Início da graduação em Engenharia da Computação." },
-    { ano: "2022", titulo: "Monitoria de Algoritmos", info: "Apoio a turmas de primeiro ano em laboratório." },
-    { ano: "2023", titulo: "Iniciação científica", info: "Pesquisa em sistemas embarcados de baixo consumo." },
-    { ano: "2024", titulo: "Estágio em desenvolvimento", info: "Manutenção de serviços internos em Java e SQL." }
+    { ano: "2025", titulo: "Ingresso no curso", info: "Início da graduação em Engenharia da Computação." },
+    { ano: "2026", titulo: "Monitoria de Algoritmos", info: "Apoio a turmas de primeiro ano em laboratório." },
+    { ano: "2026", titulo: "Iniciação científica", info: "Pesquisa em sistemas embarcados de baixo consumo." },
+    { ano: "2026", titulo: "Estágio em desenvolvimento", info: "Manutenção de serviços internos em Java e SQL." }
   ];
 
   /* ---------- Componentes ---------- */
@@ -100,7 +100,7 @@
   function Disciplinas() {
     return h("section", { id: "disciplinas" },
       h("div", { className: "container" },
-        h("h2", null, "Disciplinas cursadas"),
+        h("h2", null, "Disciplinas"),
         h("div", { className: "courses" }, disciplinas.map(function (d) {
           return h("article", { key: d.nome, className: "course" },
             h("small", null, d.sem),

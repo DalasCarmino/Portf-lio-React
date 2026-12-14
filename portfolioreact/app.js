@@ -31,17 +31,17 @@
   ];
 
   var projetos = [
-    { titulo: "Estação meteorológica IoT", tipo: "Hardware",
-      desc: "Sensores de temperatura e umidade com ESP32 enviando dados por MQTT.",
+    { titulo: "Construção de um aplicativo de cuidados", tipo: "Software",
+      desc: "Aplicativo para um projeto acadêmico",
       tags: ["C++", "ESP32", "MQTT"] },
-    { titulo: "Simulador de escalonamento", tipo: "Software",
-      desc: "Compara algoritmos de escalonamento de processos com gráficos de desempenho.",
+    { titulo: "Protótipo de Sistema de Seguranca", tipo: "Software",
+      desc: "Desvenvolvimento de um sistema de segurança para integrar em banco de dados",
       tags: ["Python", "Sistemas Operacionais"] },
-    { titulo: "Controle de estoque do laboratório", tipo: "Software",
-      desc: "Aplicação web simples para registrar empréstimo de componentes.",
+    { titulo: "Site de Recepção das Clínicas", tipo: "Software",
+      desc: "Site de recepção para projeto acadêmico",
       tags: ["JavaScript", "SQL", "React"] },
-    { titulo: "Processador de 8 bits em FPGA", tipo: "Hardware",
-      desc: "Projeto de um processador didático com conjunto de instruções reduzido.",
+    { titulo: "Montagem de Controle de Console", tipo: "Hardware",
+      desc: "Projeto pessoal sobre controle de console do zero",
       tags: ["VHDL", "FPGA"] }
   ];
 
